@@ -724,6 +724,7 @@ animation: zoomIn 1.5s ease forwards;
 }
 .notinha{
       width: 700px;
+      height: auto;
       margin-top: 100px;
 }
 }
