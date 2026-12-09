@@ -719,4 +719,7 @@ font-size: 35px;
 text-align: center;
 animation: zoomIn 1.5s ease forwards;
 }
+.sobre{
+      margin-top: -40px; /* espaço abaixo do menu */
+}
 }
